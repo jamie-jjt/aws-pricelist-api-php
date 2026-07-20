@@ -6,7 +6,8 @@ return [
         'secret' => env('AWS_SECRET_ACCESS_KEY'),
     ],
 
-    // The Pricing API only exists in us-east-1 and ap-south-1
+    // The Pricing API only exists in us-east-1 and ap-south-1.
+    // But it can return data for ALL regions via the regionCode filter.
     'pricing' => [
         'region'  => 'us-east-1',
         'version' => 'latest',
